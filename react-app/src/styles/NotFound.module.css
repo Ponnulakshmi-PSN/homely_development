@@ -1,0 +1,33 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  text-align: center;
+  gap: 1rem;
+}
+
+.code {
+  font-size: clamp(5rem, 15vw, 9rem);
+  font-weight: 900;
+  color: var(--color-border);
+  letter-spacing: -0.05em;
+  line-height: 1;
+}
+
+.message { font-size: 1rem; color: var(--color-text-muted); }
+
+.homeLink {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.55rem 1.25rem;
+  background: var(--color-primary);
+  color: #fff;
+  text-decoration: none;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background var(--transition);
+}
+.homeLink:hover { background: var(--color-primary-hover); }

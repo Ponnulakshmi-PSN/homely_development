@@ -1,0 +1,10 @@
+.page { padding-block: 3rem; }
+.heading { font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 1rem; }
+.lead { font-size: 1.05rem; color: var(--color-text-muted); max-width: 600px; margin-bottom: 2.5rem; }
+.section { margin-bottom: 2.5rem; }
+.sectionHeading { font-size: 1.2rem; font-weight: 700; margin-bottom: 1rem; }
+.stackList { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+.stackItem { font-size: 0.925rem; }
+.version { color: var(--color-text-muted); font-size: 0.8rem; }
+.role { color: var(--color-text-muted); }
+.steps { padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.925rem; }

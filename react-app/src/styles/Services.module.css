@@ -1,0 +1,101 @@
+.strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  overflow: hidden;
+  max-width: var(--max-width);
+  margin: 2rem auto;
+  width: calc(100% - calc(var(--page-padding) * 2));
+  box-shadow: 0 10px 35px rgba(8, 24, 43, 0.02);
+}
+
+.service {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 1.75rem 2rem;
+  border-right: 1px solid var(--color-border-light);
+  transition: background var(--transition);
+}
+.service:last-child {
+  border-right: none;
+}
+.service:hover {
+  background: #fafbfc;
+}
+
+.iconWrap {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform var(--transition);
+}
+
+.iconWrap svg {
+  width: 20px;
+  height: 20px;
+  stroke-width: 2.2px;
+}
+
+.service:hover .iconWrap {
+  transform: scale(1.05);
+}
+
+/* Icon color variants */
+.blue   { background: var(--color-icon-blue); color: #3b82f6; }
+.green  { background: var(--color-icon-green); color: #22c55e; }
+.orange { background: var(--color-icon-orange); color: #f97316; }
+.purple { background: var(--color-icon-purple); color: #a855f7; }
+
+.title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 2px;
+}
+
+.desc {
+  font-size: 0.775rem;
+  color: var(--color-text-muted);
+  line-height: 1.45;
+  font-weight: 500;
+}
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media (max-width: 992px) {
+  .strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .service:nth-child(2) {
+    border-right: none;
+  }
+  .service:nth-child(3) {
+    border-top: 1px solid var(--color-border-light);
+  }
+  .service:nth-child(4) {
+    border-top: 1px solid var(--color-border-light);
+    border-right: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .strip {
+    grid-template-columns: 1fr;
+    width: calc(100% - 2rem);
+    margin: 1.5rem auto;
+  }
+  .service {
+    border-right: none !important;
+    border-top: 1px solid var(--color-border-light);
+    padding: 1.25rem 1.5rem;
+  }
+  .service:first-child {
+    border-top: none;
+  }
+}

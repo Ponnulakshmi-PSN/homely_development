@@ -1,0 +1,9 @@
+.list { list-style: none; display: flex; flex-direction: column; gap: 1rem; }
+
+.empty {
+  text-align: center;
+  color: var(--color-text-muted);
+  padding: 3rem 1rem;
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+}
